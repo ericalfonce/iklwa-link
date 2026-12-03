@@ -1,0 +1,11 @@
+{
+  "schema_version": "1.0",
+  "id": "example.reverse-label",
+  "name": "Example reverse label",
+  "version": "1.0.0",
+  "entrypoint": "transform:run",
+  "inputs": [{"type": "domain", "max_batch": 25}],
+  "outputs": {"entities": ["note"], "relationships": ["annotated_by"]},
+  "network": {"allowed_hosts": []},
+  "limits": {"timeout_seconds": 10, "retries": 1, "requests_per_minute": 30}
+}
